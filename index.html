@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>베이비픽 | 육아꿀템 링크모음</title>
+<meta name="description" content="육아꿀템 큐레이션 @babypick_kr 이 소개한 제품 링크를 한곳에 모았습니다.">
+<meta property="og:title" content="베이비픽 | 육아꿀템 링크모음">
+<meta property="og:description" content="육아꿀템 큐레이션 @babypick_kr 이 소개한 제품 링크를 한곳에 모았습니다.">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --cream:#FBF5EC;
+    --panel:#FFFDF9;
+    --ink:#2B2622;
+    --ink-soft:#6B625B;
+    --accent:#C0714C;
+    --accent-soft:#F3E2D6;
+    --line:#EADFD2;
+    --radius:18px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(120% 60% at 50% 0%, #FFF7EC 0%, var(--cream) 42%, #F6EDE1 100%);
+    color:var(--ink);
+    font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+    min-height:100vh;
+  }
+  .wrap{
+    width:100%;
+    max-width:520px;
+    margin:0 auto;
+    padding:40px 20px calc(40px + env(safe-area-inset-bottom));
+  }
+
+  /* ── 헤더 ── */
+  header{text-align:center;margin-bottom:26px}
+  .avatar{
+    width:96px;height:96px;border-radius:50%;
+    margin:0 auto 14px;
+    background:var(--panel);
+    border:3px solid #fff;
+    box-shadow:0 8px 22px rgba(139,96,66,.16);
+    display:flex;align-items:center;justify-content:center;
+    font-size:44px;
+    overflow:hidden;
+  }
+  h1{
+    font-size:20px;font-weight:800;letter-spacing:-.3px;
+    margin:0 0 6px;
+  }
+  .handle{
+    display:inline-block;
+    font-size:13.5px;color:var(--accent);font-weight:700;
+    text-decoration:none;
+    background:var(--accent-soft);
+    padding:5px 12px;border-radius:999px;
+    margin-bottom:12px;
+  }
+  .tagline{
+    font-size:13.5px;color:var(--ink-soft);
+    margin:0 auto;max-width:330px;word-break:keep-all;
+  }
+
+  /* ── 팔로우 버튼 ── */
+  .follow{
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    width:100%;
+    margin:20px 0 30px;
+    padding:14px 18px;
+    border-radius:14px;
+    background:linear-gradient(135deg,#C0714C 0%,#A85C3B 100%);
+    color:#fff;font-size:15px;font-weight:700;text-decoration:none;
+    box-shadow:0 8px 18px rgba(168,92,59,.26);
+    transition:transform .12s ease;
+  }
+  .follow:active{transform:scale(.985)}
+  .follow svg{width:18px;height:18px}
+
+  /* ── 섹션 제목 ── */
+  .section-title{
+    display:flex;align-items:center;gap:8px;
+    font-size:12.5px;font-weight:700;color:var(--ink-soft);
+    letter-spacing:.4px;
+    margin:0 0 12px 4px;
+  }
+  .section-title::after{
+    content:"";flex:1;height:1px;background:var(--line);
+  }
+
+  /* ── 링크 카드 ── */
+  ul.links{list-style:none;margin:0 0 26px;padding:0;display:flex;flex-direction:column;gap:11px}
+  .card{
+    display:flex;align-items:center;gap:13px;
+    width:100%;
+    padding:14px 16px;
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    text-decoration:none;color:inherit;
+    box-shadow:0 3px 10px rgba(139,96,66,.055);
+    transition:transform .12s ease, box-shadow .12s ease, border-color .12s ease;
+  }
+  .card:active{
+    transform:scale(.985);
+    box-shadow:0 1px 4px rgba(139,96,66,.1);
+    border-color:var(--accent-soft);
+  }
+  .num{
+    flex:0 0 auto;
+    width:38px;height:38px;border-radius:12px;
+    background:var(--accent-soft);
+    color:#9A5433;
+    display:flex;align-items:center;justify-content:center;
+    font-size:18px;
+  }
+  .body{flex:1;min-width:0}
+  .title{
+    display:block;
+    font-size:14.5px;font-weight:700;letter-spacing:-.2px;
+    margin:0 0 3px;
+    line-height:1.35;
+    word-break:keep-all;
+  }
+  .sub{
+    display:block;
+    font-size:12px;color:var(--ink-soft);
+    margin:0;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .price{
+    flex:0 0 auto;
+    font-size:12.5px;font-weight:800;color:var(--accent);
+    white-space:nowrap;
+  }
+
+  /* ── 하단 고지 ── */
+  .notice{
+    margin-top:8px;
+    padding:16px 16px 15px;
+    border-radius:14px;
+    background:rgba(255,253,249,.75);
+    border:1px dashed var(--line);
+    font-size:11.5px;
+    color:var(--ink-soft);
+    line-height:1.65;
+    word-break:keep-all;
+  }
+  .notice strong{color:var(--ink);font-weight:700}
+  .notice p{margin:0 0 7px}
+  .notice p:last-child{margin:0}
+  .foot{
+    margin-top:22px;text-align:center;
+    font-size:11px;color:#A99E94;
+  }
+  .foot a{color:#A99E94;text-decoration:none}
+  @media (prefers-reduced-motion:reduce){
+    .card,.follow{transition:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="avatar" aria-hidden="true">🍼</div>
+    <h1>베이비픽 | 육아꿀템 큐레이션</h1>
+    <a class="handle" href="https://www.instagram.com/babypick_kr" target="_blank" rel="noopener">@babypick_kr</a>
+    <p class="tagline">육아하면서 진짜 써본 것만 골라 소개합니다.<br>카드 한 장에 비교 포인트까지 정리했어요.</p>
+  </header>
+
+  <a class="follow" href="https://www.instagram.com/babypick_kr" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="3" y="3" width="18" height="18" rx="5" ry="5"></rect>
+      <circle cx="12" cy="12" r="4"></circle>
+      <line x1="17.5" y1="6.5" x2="17.5" y2="6.5"></line>
+    </svg>
+    인스타그램에서 보기
+  </a>
+
+  <p class="section-title">소개한 제품 링크</p>
+
+  <ul class="links">
+    <li>
+      <a class="card" href="https://link.coupang.com/a/i2VA5OTCgK" target="_blank" rel="noopener sponsored">
+        <span class="num" aria-hidden="true">🍼</span>
+        <span class="body">
+          <span class="title">휴대용 분유포트 · 젖병 워머</span>
+          <span class="sub">보아르 이지 전기포트 M1 (VO-KI014)</span>
+        </span>
+        <span class="price">49,800원</span>
+      </a>
+    </li>
+    <li>
+      <a class="card" href="https://link.coupang.com/a/i2VCVab8ZE" target="_blank" rel="noopener sponsored">
+        <span class="num" aria-hidden="true">🥣</span>
+        <span class="body">
+          <span class="title">흡착 식판 (3구 디바이더)</span>
+          <span class="sub">모윰 3구 디바이더 흡착 식판 · 피스타치오</span>
+        </span>
+        <span class="price">34,400원</span>
+      </a>
+    </li>
+    <li>
+      <a class="card" href="https://link.coupang.com/a/i2VEk4HBIG" target="_blank" rel="noopener sponsored">
+        <span class="num" aria-hidden="true">🧻</span>
+        <span class="body">
+          <span class="title">물티슈 워머 (갈이 자리용)</span>
+          <span class="sub">콤비 콤팩트 물티슈 워머 · 베이지</span>
+        </span>
+        <span class="price">59,900원</span>
+      </a>
+    </li>
+    <li>
+      <a class="card" href="https://link.coupang.com/a/i2VGUJdtCu" target="_blank" rel="noopener sponsored">
+        <span class="num" aria-hidden="true">🌬️</span>
+        <span class="body">
+          <span class="title">유모차 선풍기 (어린이 KC)</span>
+          <span class="sub">모두스마일 24h작동 어린이KC인증 · 흰색 오리</span>
+        </span>
+        <span class="price">39,800원</span>
+      </a>
+    </li>
+    <li>
+      <a class="card" href="https://link.coupang.com/a/i2VMrvDsI0" target="_blank" rel="noopener sponsored">
+        <span class="num" aria-hidden="true">✋</span>
+        <span class="body">
+          <span class="title">아기 손톱 · 네일트리머</span>
+          <span class="sub">마더케이 영유아 네일트리머 · 혼합색상</span>
+        </span>
+        <span class="price">15,900원</span>
+      </a>
+    </li>
+    <li>
+      <a class="card" href="https://link.coupang.com/a/i2VNRGZGDY" target="_blank" rel="noopener sponsored">
+        <span class="num" aria-hidden="true">🛁</span>
+        <span class="body">
+          <span class="title">접이식 아기 욕조</span>
+          <span class="sub">말랑하니 유아용 접이식 욕조 · 아몬드밀크</span>
+        </span>
+        <span class="price">32,900원</span>
+      </a>
+    </li>
+    <li>
+      <a class="card" href="https://link.coupang.com/a/i2VO95WJoG" target="_blank" rel="noopener sponsored">
+        <span class="num" aria-hidden="true">☁️</span>
+        <span class="body">
+          <span class="title">역류방지쿠션</span>
+          <span class="sub">제이앤제나 역류방지쿠션 · 커버+솜 23도 세트</span>
+        </span>
+        <span class="price">110,000원</span>
+      </a>
+    </li>
+    <li>
+      <a class="card" href="https://link.coupang.com/a/i2VQXHZDrw" target="_blank" rel="noopener sponsored">
+        <span class="num" aria-hidden="true">🧺</span>
+        <span class="body">
+          <span class="title">기저귀 정리함 (칸막이 패브릭)</span>
+          <span class="sub">YU 다용도 패브릭 방수 기저귀 정리함 · 플라워베이지</span>
+        </span>
+        <span class="price">24,900원</span>
+      </a>
+    </li>
+    <li>
+      <a class="card" href="https://link.coupang.com/a/i2VSngF35o" target="_blank" rel="noopener sponsored">
+        <span class="num" aria-hidden="true">🚽</span>
+        <span class="body">
+          <span class="title">외출용 접이식 변기커버</span>
+          <span class="sub">아가드 휴대용 접이식 변기커버 2세대 · 아이보리</span>
+        </span>
+        <span class="price">24,900원</span>
+      </a>
+    </li>
+  </ul>
+
+  <div class="notice">
+    <p><strong>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong></p>
+    <p>표시 가격은 2026년 11월 28일 기준 쿠팡 판매가이며, 옵션·쿠폰·시점에 따라 달라질 수 있습니다. 구매 결정 전 상품 페이지에서 최종 가격과 배송 정보를 확인해 주세요.</p>
+  </div>
+
+  <p class="foot">
+    © 2026 베이비픽 · <a href="https://www.instagram.com/babypick_kr" target="_blank" rel="noopener">@babypick_kr</a>
+  </p>
+
+</div>
+</body>
+</html>
