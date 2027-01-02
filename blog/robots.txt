@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ktttwmn5nd-stack.github.io/babypick-links/blog/sitemap.xml

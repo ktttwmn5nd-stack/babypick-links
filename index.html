@@ -70,7 +70,7 @@
   .follow{
     display:flex;align-items:center;justify-content:center;gap:8px;
     width:100%;
-    margin:20px 0 30px;
+    margin:20px 0 10px;
     padding:14px 18px;
     border-radius:14px;
     background:linear-gradient(135deg,#C0714C 0%,#A85C3B 100%);
@@ -80,6 +80,21 @@
   }
   .follow:active{transform:scale(.985)}
   .follow svg{width:18px;height:18px}
+
+  /* ── 블로그 버튼 ── */
+  .blog-link{
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    width:100%;
+    margin:0 0 30px;
+    padding:13px 18px;
+    border-radius:14px;
+    background:var(--panel);
+    border:1px solid var(--line);
+    color:var(--accent);
+    font-size:14px;font-weight:700;text-decoration:none;
+    box-shadow:0 4px 14px rgba(139,96,66,.07);
+  }
+  .blog-link:active{transform:scale(.985)}
 
   /* ── 섹션 제목 ── */
   .section-title{
@@ -181,6 +196,8 @@
     </svg>
     인스타그램에서 보기
   </a>
+
+  <a class="blog-link" href="blog/">📝 블로그 글 모아보기</a>
 
   <p class="section-title">소개한 제품 링크</p>
 
