@@ -1015,14 +1015,18 @@ def build(blog_dir: Path, partners_path: Path, posts_img_dir: Path, out_dir: Pat
 
 
 def publish(out_dir: Path, posts, skipped):
+    repo = out_dir.resolve()
+    while not (repo / ".git").exists() and repo.parent != repo:
+        repo = repo.parent
+
     def run(args, check=True):
-        r = subprocess.run(args, cwd=str(out_dir), capture_output=True, text=True)
+        r = subprocess.run(args, cwd=str(repo), capture_output=True, text=True)
         if check and r.returncode != 0:
             raise SystemExit(f"git 명령 실패: {' '.join(args)}\n{r.stdout}\n{r.stderr}")
         return r
 
-    if not (out_dir / ".git").exists():
-        print("! --publish 를 줬지만 출력 폴더가 git 저장소가 아닙니다:", out_dir, file=sys.stderr)
+    if not (repo / ".git").exists():
+        print("! --publish 를 줬지만 출력 폴더가 git 저장소 안이 아닙니다:", out_dir, file=sys.stderr)
         return
     run(["git", "add", "-A"])
     st = run(["git", "status", "--porcelain"]).stdout.strip()
